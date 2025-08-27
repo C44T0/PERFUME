@@ -1,0 +1,227 @@
+:root{
+    --pri: #f09c0c;
+    --sec: #ffffff;
+    --thi:#bdbdbd;
+    --four:#000000;
+    --shadow:0 10px 20px rgba(0,0,0,.08),
+   0 2px 6px rgba(0,0,0,.05);
+  --ring:0 0 0 6px rgba(0,0,0,.04);                                                                                      
+    
+    *{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    list-style: none;
+    a{
+        text-decoration: none;}}}
+
+.HEADER{
+    display: flex;
+    justify-content: space-between;
+    padding: 1px;
+    animation-name: HEADER;
+    animation-duration: 2s;
+.logo img{
+    width: 90px;
+    height: 60px;}
+.list{
+    margin-top: 20px;
+    margin-right: 40px;}
+ul{
+    display: flex;
+    font-size: 20px;
+    gap: 150px;
+    font-weight: bold;}
+a{
+    color:var(--thi);
+   
+    &:hover{
+    color: var(--thi);
+    font-size: 25PX;
+    transition: all;
+    transition-duration: 1s;
+    transition-timing-function: ease-out;
+    transition-timing-function: ease-IN;}}
+
+    .HOME{
+    
+    color: var(--four);
+    font-size: 25PX;}
+.icons{
+    margin-top: 17px;
+    margin-right: 100px; 
+
+    
+i{
+    font-size: 35px;
+    color: var(--pri);
+     &:hover{
+    color: var(--thi);
+    font-size: 35PX;
+    transition: all;
+    transition-duration: 1s;
+    transition-timing-function: ease-out;
+    transition-timing-function: ease-IN;}
+.nav-btn I {
+        display: none;
+    }
+}}}
+@keyframes HEADER{
+0%  {color: rgba(255, 255, 255, 0);
+    TRANSFORM: TRANSLATE(0PX, -100PX);}
+50% {color: rgba(255, 255, 255, 0);
+    TRANSFORM: TRANSLATE(0PX, 30PX);}
+100% {color: white;
+    TRANSFORM: TRANSLATE(0PX, 0PX);}}
+
+    
+.HERO-1{
+        margin-left: 80px;
+        margin-top: 100px;
+        margin-right: 80px;
+
+        H1{
+            text-align: center;
+            font-size: 50PX;}
+        .CARD-LIST{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 70px;
+
+        .card {
+        background:var(--sec);
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: 0.3s;
+        &:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);}}
+
+        .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;}
+
+        .card-content {
+        padding: 15px;
+        h2 {
+        font-size: 20px;
+        margin: 0;
+        color:var(--four);}
+        p {
+        font-size: 14px;
+        color: var(--thi);
+        margin: 10px 0;}}
+
+        .price {
+        font-size: 18px;
+        font-weight: bold;
+        color: var(--four);}
+
+        .btn {
+        display: inline-block;
+        padding: 10px 15px;
+        margin-top: 10px;
+        background: var(--pri);
+        color: #fff;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: 0.3s;
+        &:hover {
+        background: var(--pri);}}}}
+
+.HERO-2 {
+    height: 400PX;
+    margin-top: 50PX;
+h1{
+    padding-top: 50px;
+    padding-bottom: 20px;
+    margin-left: 80px;}
+
+.store {
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-evenly;}
+
+.store img{
+    width: 140px;
+    height: 140px;
+    margin-bottom: 20PX;
+    margin-left: -15PX;
+    border-radius: 20PX;
+    transition: 0.3s;
+
+    &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);}}
+a{
+    font-size: 20PX;
+    font-weight: bold;
+    color: var(--four);
+    text-align: center;
+     transition: 0.3s;
+
+    &:hover {
+    transform: translateY(-10px);
+    font-size: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+   
+}}
+
+.FOOTER{
+    margin-top: 100px;
+    background-color: var(--pri);
+    text-align: center;
+    height: 70vh;
+    color:var(--four);
+    font-size: 20px;
+
+    .center{
+h5{
+    padding-top: 80px;}
+button {
+    margin-bottom: 50px;
+    margin-top: 20px;
+    width: 300PX;
+    height: 50PX;
+    border: none;
+    border-radius: 10PX;
+    background-color: var(--sec);
+    font-weight: bold;
+    font-size: 20PX;
+
+    &:hover{
+    color: var(--sec);
+    background-color: var(--thi); }}}
+    .Down{
+   margin-top: 20PX;}}
+
+
+@media (max-width: 834px){
+.HERO-1{
+   .CARD-LIST{
+    display: block;
+    margin-top: 20px;
+    margin-right: 40px;
+    .card{
+        margin-top: 40px;
+    }
+   }}
+.FOOTER{
+    height: 400px;}}
+
+@media (max-width: 600px){
+  .HEADER{
+    .list{
+        display: none;}
+    .icons{
+        display: none;}
+    I {
+        font-size: 40PX;
+        color: var(--pri);
+    }}
+.HERO-2{
+    display: none;}}
+    
